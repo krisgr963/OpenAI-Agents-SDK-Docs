@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OpenAI Agents SDK — Python Documentation</title>
+    <meta
+      name="description"
+      content="Modern interactive documentation for the OpenAI Agents SDK for Python, featuring live runnable examples, dark mode, sidebar navigation, and Algolia DocSearch."
+    />
+    <meta property="og:title" content="OpenAI Agents SDK — Python Documentation" />
+    <meta
+      property="og:description"
+      content="Modern interactive documentation for the OpenAI Agents SDK for Python, featuring live runnable examples, dark mode, sidebar navigation, and Algolia DocSearch."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('agents-docs-theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (stored === 'dark' || (!stored && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-white text-slate-900 antialiased selection:bg-teal-500/20 selection:text-teal-900 dark:bg-[#090C12] dark:text-slate-100 dark:selection:bg-teal-400/25 dark:selection:text-teal-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

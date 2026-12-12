@@ -1,0 +1,6 @@
+{
+  "name": "OpenAI Agents SDK Docs",
+  "description": "Modern interactive documentation for the OpenAI Agents SDK for Python, featuring live runnable examples, dark mode, sidebar navigation, and Algolia DocSearch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
